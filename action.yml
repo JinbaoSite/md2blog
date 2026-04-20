@@ -1,4 +1,4 @@
-name: 'MD to HTML Pro'
+name: 'MD to Blog Pro'
 description: 'Transforms your markdown repo into a static site'
 runs:
   using: 'composite'
